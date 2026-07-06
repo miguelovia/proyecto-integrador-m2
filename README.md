@@ -156,10 +156,13 @@ con una dimensionalidad de 1,536 dimensiones por vector.
 
 ### Método de búsqueda vectorial
 
-Se utiliza **búsqueda k-NN por similitud coseno** (`similarity_search`, k=3) de ChromaDB.
-ChromaDB almacena los vectores con persistencia en disco (SQLite), lo que permite indexar una
-sola vez y consultar múltiples veces sin regenerar embeddings. El valor k=3 recupera los 3
-chunks más relevantes para construir el contexto del LLM.
+Usamos `similarity_search` de Chroma (k-NN por similitud coseno, k=3) porque el usuario no
+siempre pregunta con las mismas palabras que usa el FAQ, y una búsqueda por texto exacto se
+quedaría corta. Los embeddings agarran el significado, no el texto literal, así que encuentran
+el chunk correcto aunque esté parafraseado. k=3 es el punto medio: ni tan poco que se quede
+corto de contexto, ni tan alto que le metamos ruido innecesario al prompt del LLM. Y como Chroma
+persiste los vectores en disco, el índice se genera una sola vez y se consulta las veces que
+sea sin volver a pagar el costo de los embeddings.
 
 ### Arquitectura RAG
 
@@ -202,3 +205,7 @@ python -m pytest tests/test_query.py::test_load_vector_store_missing_raises -v
 ```bash
 python -m pytest -v
 ```
+
+### Justificación
+El uso de chunking `RecursiveCharacterTextSplitter` es por el tipo de documento de preguntas frecuentes ya viene segmentado en unidades (pregunta + respuesta), es más simple y determinista, el tamaño del chunk porque la cantidad abarca la pregunta y su respuesta, el tamaño del overlap para que conserve el contexto previo de un corte para evitar perder información clave.
+Usamos `similarity_search` de Chroma porque el usuario no siempre pregunta con las mismas palabras que usa el FAQ, y una búsqueda por texto exacto se quedaría corta. Los embeddings agarran el significado, no el texto literal, así que encuentran el chunk correcto.
