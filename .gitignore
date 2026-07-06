@@ -1,0 +1,23 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Variables de entorno
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Vector store generado por build_index.py
+vector_db/
+
+# Sistema operativo / editores
+.DS_Store
+.vscode/
+.idea/

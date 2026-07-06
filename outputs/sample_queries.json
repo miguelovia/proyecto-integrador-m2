@@ -1,0 +1,56 @@
+[
+  {
+    "user_question": "¿Como puedo cancelar mi subscripción?",
+    "system_answer": "Puedes cancelar tu suscripción desde el panel de administración sin necesidad de contactar a soporte. La cancelación se hará efectiva al finalizar el ciclo de facturación vigente, y no se realizarán cobros adicionales después de esa fecha.",
+    "chunks_related": [
+      {
+        "chunk_id": 0,
+        "content": "10. CANCELACIÓN Y REEMBOLSOS\n\n¿Puedo cancelar mi suscripción en cualquier momento?\nSí, puedes cancelar tu suscripción desde el panel de administración sin necesidad de contactar a soporte. La cancelación se hace efectiva al finalizar el ciclo de facturación vigente; no se realizan cobros adicionales después de esa fecha."
+      },
+      {
+        "chunk_id": 1,
+        "content": "¿Qué sucede con mis datos si cancelo mi suscripción?\nTras la cancelación, tu cuenta entra en un período de gracia de 30 días durante el cual puedes\nreactivarla sin perder datos. Pasados los 30 días, los datos se eliminan de forma permanente de\nnuestros servidores. Antes de cancelar, te recomendamos exportar tus datos usando la función de\nexportación completa en Configuración → Exportar Datos (formatos CSV, JSON y ZIP con archivos)."
+      },
+      {
+        "chunk_id": 2,
+        "content": "¿Qué pasa con mis datos si cancelo mi suscripción?\nAl cancelar, tus datos permanecen disponibles para exportación durante 90 días. Después de ese periodo, se eliminan de forma permanente e irreversible de nuestros servidores, salvo obligación legal de conservación (por ejemplo, información fiscal o laboral que deba resguardarse por más tiempo).\n\n7. INTEGRACIONES Y API"
+      }
+    ]
+  },
+  {
+    "user_question": "¿Que planes tiene?",
+    "system_answer": "ProyectoHub ofrece los siguientes planes:\n\n1. **Starter (gratuito)**: hasta 5 usuarios, 3 proyectos activos, 1 GB de almacenamiento.\n2. **Professional**: 12 USD/usuario/mes si se paga anualmente o 15 USD mes a mes. Permite hasta 100 proyectos activos, 20 GB de almacenamiento, integraciones avanzadas y reportes personalizados.\n3. **Business**: 25 USD/usuario/mes si se paga anualmente o 30 USD mes a mes. Incluye todo lo del plan Professional más SSO.",
+    "chunks_related": [
+      {
+        "chunk_id": 0,
+        "content": "¿Qué planes ofrece ProyectoHub?"
+      },
+      {
+        "chunk_id": 1,
+        "content": "-----------------------------------------------------------\n3. PLANES Y FACTURACIÓN\n-----------------------------------------------------------"
+      },
+      {
+        "chunk_id": 2,
+        "content": "¿Cuáles son los planes disponibles y sus precios?\nProyectoHub ofrece cuatro planes:\n- Starter (gratuito): hasta 5 usuarios, 3 proyectos activos, 1 GB de almacenamiento.\n- Professional (12 USD/usuario/mes anual o 15 USD mes a mes): hasta 100 proyectos activos,\n  20 GB de almacenamiento, integraciones avanzadas, reportes personalizados.\n- Business (25 USD/usuario/mes anual o 30 USD mes a mes): todo lo de Professional más SSO,"
+      }
+    ]
+  },
+  {
+    "user_question": "¿Cómo se solicitan las vacaciones?",
+    "system_answer": "Los colaboradores solicitan vacaciones directamente desde la app. La solicitud pasa por un flujo de aprobación configurable, que puede incluir al líder directo, Recursos Humanos, o ambos. Una vez aprobada, se reflejaautomáticamente en el calendario de nómina y en el control de asistencia.",
+    "chunks_related": [
+      {
+        "chunk_id": 0,
+        "content": "¿Cómo se solicitan y aprueban las vacaciones o permisos?\nLos colaboradores solicitan vacaciones, permisos o incapacidades directamente desde la app. La solicitud pasa por un flujo de aprobación configurable (líder directo, RH, o ambos) y una vez aprobada se refleja automáticamente en el calendario de nómina y en el control de asistencia.\n\n4. RECLUTAMIENTO Y ONBOARDING"
+      },
+      {
+        "chunk_id": 1,
+        "content": "¿Las vacaciones se pueden pagar en lugar de tomarlas?\nNo se permite el pago en sustitución de las vacaciones mientras el trabajador siga activo, salvo la prima vacacional correspondiente. Únicamente al finalizer la relación laboral se pagan los días de vacaciones no disfrutados, proporcionales al tiempo trabajado."
+      },
+      {
+        "chunk_id": 2,
+        "content": "¿Cuántos días de vacaciones corresponden a un trabajador?"
+      }
+    ]
+  }
+]

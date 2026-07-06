@@ -1,0 +1,131 @@
+PREGUNTAS FRECUENTES — PROYECTOHUB
+Plataforma SaaS de Gestión de Recursos Humanos
+==========================================================
+
+1. PLANES Y PRECIOS
+
+¿Qué planes ofrece ProyectoHub?
+ProyectoHub ofrece cuatro planes pensados para empresas de distintos tamaños: Starter, Growth, Business y Enterprise. El plan Starter está diseñado para equipos de hasta 15 colaboradores e incluye control de asistencia, expedientes digitales y solicitudes de vacaciones. El plan Growth, para equipos de hasta 100 colaboradores, agrega nómina automatizada, evaluaciones de desempeño y reportes avanzados. El plan Business, para hasta 500 colaboradores, incluye reclutamiento (ATS), firma electrónica de documentos y soporte prioritario. El plan Enterprise está pensado para organizaciones de más de 500 colaboradores y ofrece integraciones personalizadas, un gestor de cuenta dedicado y acuerdos de nivel de servicio (SLA) a medida.
+
+¿Cuánto cuesta cada plan?
+El precio se calcula por colaborador activo al mes. Starter tiene un costo de 45 pesos por colaborador; Growth, 89 pesos; Business, 149 pesos; y Enterprise maneja precios personalizados según el volumen y los módulos contratados. Todos los planes se facturan mensual o anualmente, con un 15% de descuento al elegir el ciclo anual.
+
+¿Existe una versión de prueba gratuita?
+Sí. ProyectoHub ofrece 14 días de prueba gratuita en los planes Starter, Growth y Business, sin necesidad de ingresar una tarjeta de crédito. Al finalizar el periodo de prueba, puedes elegir un plan de pago o continuar con una versión limitada gratuita para equipos de hasta 5 colaboradores.
+
+¿Puedo cambiar de plan en cualquier momento?
+Sí, puedes hacer upgrade o downgrade de tu plan desde el panel de administración, sección "Facturación y Plan". Los cambios de upgrade se aplican de inmediato y se prorratea el costo restante del ciclo; los downgrades se aplican al inicio del siguiente ciclo de facturación.
+
+¿Qué métodos de pago aceptan?
+Aceptamos tarjetas de crédito y débito (Visa, Mastercard, American Express), transferencia SPEI para planes Business y Enterprise, y domiciliación automática mensual. Las facturas se emiten con CFDI 4.0 conforme a la normativa fiscal mexicana.
+
+2. MÓDULO DE NÓMINA
+
+¿ProyectoHub calcula la nómina automáticamente?
+Sí. El módulo de nómina calcula percepciones, deducciones, ISR, cuotas obrero-patronales de IMSS e INFONAVIT de forma automática, con base en las tablas fiscales vigentes actualizadas por nuestro equipo cada vez que el SAT publica cambios. El sistema también timbra los recibos de nómina (CFDI de nómina) directamente desde la plataforma.
+
+¿Puedo configurar percepciones y deducciones personalizadas?
+Sí, desde el módulo de nómina puedes crear conceptos personalizados (bonos, comisiones, préstamos, fondo de ahorro, vales de despensa) y definir si son gravables o exentos, así como su periodicidad de aplicación.
+
+¿Cómo se gestionan los periodos de pago?
+Puedes configurar periodos semanales, quincenales o mensuales según la política de tu empresa. El sistema genera automáticamente el calendario de pagos y te notifica con anticipación las fechas límite para cargar incidencias como faltas, permisos u horas extra.
+
+¿ProyectoHub calcula el aguinaldo y la PTU?
+Sí, el sistema calcula automáticamente el aguinaldo proporcional o completo según la antigüedad de cada colaborador, y ofrece un módulo específico para el cálculo y repartición de la PTU (Participación de los Trabajadores en las Utilidades) con base en los datos fiscales que cargues.
+
+3. CONTROL DE ASISTENCIA Y HORARIOS
+
+¿Cómo registran los colaboradores su entrada y salida?
+Los colaboradores pueden registrar asistencia desde la app móvil de ProyectoHub (con geolocalización opcional), mediante un lector biométrico compatible, o desde un checador físico con tarjeta NFC. Todos los registros se sincronizan en tiempo real con el panel de RH.
+
+¿El sistema detecta retardos y faltas automáticamente?
+Sí, ProyectoHub compara los registros de entrada contra los horarios configurados para cada puesto o turno y marca automáticamente retardos, faltas injustificadas y salidas anticipadas, generando alertas para el líder directo y el área de RH.
+
+¿Puedo gestionar turnos rotativos?
+Sí, el módulo de horarios permite configurar turnos fijos, rotativos y jornadas mixtas o nocturnas. También puedes asignar horarios especiales para días festivos o eventos particulares sin afectar la configuración general.
+
+¿Cómo se solicitan y aprueban las vacaciones o permisos?
+Los colaboradores solicitan vacaciones, permisos o incapacidades directamente desde la app. La solicitud pasa por un flujo de aprobación configurable (líder directo, RH, o ambos) y una vez aprobada se refleja automáticamente en el calendario de nómina y en el control de asistencia.
+
+4. RECLUTAMIENTO Y ONBOARDING
+
+¿ProyectoHub incluye un sistema de reclutamiento (ATS)?
+Sí, disponible en los planes Business y Enterprise. El ATS permite publicar vacantes en múltiples bolsas de trabajo desde un solo panel, dar seguimiento a candidatos por etapas (postulación, entrevista, oferta, contratación) y colaborar con el equipo mediante comentarios y calificaciones internas.
+
+¿Cómo funciona el onboarding digital?
+Una vez contratado un candidato, ProyectoHub genera automáticamente un flujo de onboarding personalizable que incluye la carga de documentos (identificación, CURP, RFC, comprobante de domicilio), firma electrónica del contrato laboral y asignación de accesos a los sistemas internos según el rol.
+
+¿Se pueden firmar contratos electrónicamente?
+Sí, ProyectoHub cuenta con firma electrónica avanzada integrada, válida legalmente conforme a la Ley de Firma Electrónica Avanzada en México, para contratos laborales, políticas internas y otros documentos que requieran aceptación del colaborador.
+
+5. EVALUACIÓN DE DESEMPEÑO Y DESARROLLO
+
+¿Qué herramientas de evaluación de desempeño ofrece la plataforma?
+ProyectoHub incluye evaluaciones de desempeño 90°, 180° y 360°, configurables por ciclo (trimestral, semestral o anual). Puedes definir competencias, objetivos (OKR o KPI) y escalas de calificación personalizadas según la cultura de tu organización.
+
+¿Los colaboradores pueden ver su historial de evaluaciones?
+Sí, cada colaborador tiene acceso a su propio historial de evaluaciones, retroalimentación recibida y progreso respecto a sus objetivos desde el portal de autoservicio.
+
+¿ProyectoHub ofrece planes de carrera o sucesión?
+En el plan Enterprise, el módulo de desarrollo permite mapear planes de carrera, identificar posiciones clave y definir planes de sucesión con base en el desempeño histórico y las competencias evaluadas de cada colaborador.
+
+6. SEGURIDAD Y PRIVACIDAD DE DATOS
+
+¿Cómo protege ProyectoHub la información de mis colaboradores?
+Toda la información se almacena cifrada en reposo (AES-256) y en tránsito (TLS 1.2 o superior). Contamos con controles de acceso basados en roles (RBAC), autenticación de dos factores (2FA) opcional para todos los usuarios administradores, y registros de auditoría de cada acción relevante dentro de la plataforma.
+
+¿Dónde se almacenan los datos?
+Los datos se almacenan en centros de datos certificados dentro de la nube de AWS, con réplicas en al menos dos regiones para garantizar disponibilidad. Los clientes Enterprise pueden solicitar que sus datos se mantengan exclusivamente en centros de datos ubicados en México.
+
+¿ProyectoHub cumple con la Ley Federal de Protección de Datos Personales?
+Sí, ProyectoHub cumple con la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP) y cuenta con un aviso de privacidad disponible para cada organización cliente, así como procesos definidos para el ejercicio de derechos ARCO (Acceso, Rectificación, Cancelación y Oposición).
+
+¿Qué pasa con mis datos si cancelo mi suscripción?
+Al cancelar, tus datos permanecen disponibles para exportación durante 90 días. Después de ese periodo, se eliminan de forma permanente e irreversible de nuestros servidores, salvo obligación legal de conservación (por ejemplo, información fiscal o laboral que deba resguardarse por más tiempo).
+
+7. INTEGRACIONES Y API
+
+¿ProyectoHub se integra con otras herramientas?
+Sí, contamos con integraciones nativas con sistemas contables (Contpaqi, Aspel), plataformas de comunicación (Slack, Microsoft Teams), y proveedores de timbrado fiscal para CFDI. También ofrecemos conectores para Google Workspace y Microsoft 365 para la sincronización de directorios de usuarios.
+
+¿Tienen una API disponible?
+Sí, ProyectoHub cuenta con una API REST documentada disponible en los planes Business y Enterprise, que permite consultar y sincronizar información de colaboradores, nómina y asistencia con sistemas internos de la empresa. El acceso se gestiona mediante llaves API con permisos configurables (lectura, escritura, o ambos).
+
+¿Puedo exportar mis datos a Excel o CSV?
+Sí, todos los reportes generados dentro de la plataforma (nómina, asistencia, evaluaciones, reclutamiento) se pueden exportar en formato CSV, Excel o PDF desde el panel correspondiente, sin límite de exportaciones mensuales.
+
+8. SOPORTE Y ATENCIÓN AL CLIENTE
+
+¿Qué canales de soporte están disponibles?
+Ofrecemos soporte por chat en vivo dentro de la plataforma, correo electrónico y una base de conocimientos con tutoriales en video. Los planes Business y Enterprise incluyen soporte telefónico prioritario y tiempos de respuesta garantizados (SLA) de hasta 4 horas hábiles.
+
+¿Existe un gestor de cuenta dedicado?
+Sí, los clientes del plan Enterprise cuentan con un Customer Success Manager dedicado, quien acompaña la implementación inicial, capacitaciones periódicas y revisiones trimestrales de uso de la plataforma.
+
+¿Ofrecen capacitación para el equipo de RH?
+Sí, todos los planes incluyen acceso a la Academia ProyectoHub, con cursos en línea sobre el uso de cada módulo. Los planes Business y Enterprise incluyen adicionalmente sesiones de capacitación en vivo con un especialista de producto durante la implementación.
+
+9. MIGRACIÓN DE DATOS E IMPLEMENTACIÓN
+
+¿Cuánto tiempo toma implementar ProyectoHub?
+El tiempo de implementación depende del tamaño de la organización y los módulos contratados. En promedio, empresas con el plan Starter completan la implementación en 3 a 5 días hábiles, mientras que implementaciones Enterprise con integraciones personalizadas pueden tomar de 4 a 8 semanas.
+
+¿Puedo migrar la información de mi sistema anterior?
+Sí, nuestro equipo de implementación te ayuda a migrar datos históricos de nómina, expedientes de colaboradores y registros de asistencia desde hojas de cálculo o sistemas anteriores, mediante plantillas de carga masiva o conexión directa si el sistema de origen lo permite.
+
+¿Qué pasa si tengo colaboradores en distintos regímenes fiscales o estados?
+ProyectoHub soporta múltiples centros de trabajo, regímenes fiscales y tablas de retención por entidad federativa, lo cual es especialmente útil para empresas con operaciones distribuidas en distintos estados de la República.
+
+10. CANCELACIÓN Y REEMBOLSOS
+
+¿Puedo cancelar mi suscripción en cualquier momento?
+Sí, puedes cancelar tu suscripción desde el panel de administración sin necesidad de contactar a soporte. La cancelación se hace efectiva al finalizar el ciclo de facturación vigente; no se realizan cobros adicionales después de esa fecha.
+
+¿Ofrecen reembolsos?
+Los pagos realizados no son reembolsables una vez iniciado el ciclo de facturación, salvo en casos de error de cobro comprobado o cancelación dentro de los primeros 7 días de una nueva contratación, conforme a nuestra política de garantía de satisfacción.
+
+¿Qué pasa si no pago a tiempo mi suscripción?
+Si un pago no se procesa correctamente, el sistema reintenta el cobro automáticamente durante 5 días. Si el pago sigue sin procesarse, la cuenta pasa a un estado de acceso restringido (solo lectura) hasta regularizar el pago, sin pérdida de información.
+
+---
+Este documento tiene fines informativos generales sobre el funcionamiento de la plataforma ProyectoHub y no constituye un contrato de servicio. Para condiciones específicas de tu organización, consulta el contrato vigente o comunícate con tu gestor de cuenta o con el equipo de soporte de ProyectoHub.
