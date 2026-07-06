@@ -7,3 +7,4 @@ langchain-core>=0.3
 chromadb>=0.5
 openai>=1.0
 python-dotenv>=1.0
+pytest>=8.0
