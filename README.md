@@ -105,7 +105,6 @@ Ejemplo de salida JSON:
 ```bash
 python src/query.py "¿Cómo activo la autenticación de dos factores?" > outputs/mi_respuesta.json
 ```
-
 ---
 
 ## Estructura del proyecto
@@ -117,6 +116,10 @@ proyecto-integrador-m2/
 ├── src/
 │   ├── build_index.py         # Pipeline de indexación (carga → chunks → embeddings → ChromaDB)
 │   └── query.py               # Pipeline de consultas (pregunta → retrieval → LLM → JSON)
+├── tests/
+│   ├── conftest.py            # Agrega src/ al path para importar los módulos en las pruebas
+│   ├── test_build_index.py    # Pruebas unitarias del pipeline de indexación
+│   └── test_query.py          # Pruebas unitarias del pipeline de consultas
 ├── outputs/
 │   └── sample_queries.json    # Ejemplos de consulta-respuesta en el formato de salida
 ├── vector_db/                 # Generado automáticamente por build_index.py
@@ -167,4 +170,35 @@ Pregunta → Embedding (text-embedding-3-small)
          → Construcción de prompt con contexto
          → Generación con ChatOpenAI (gpt-4o-mini)
          → Respuesta en JSON estructurado
+```
+
+---
+
+## Pruebas
+
+El proyecto incluye pruebas unitarias con `pytest` en `tests/` para `build_index.py` y `query.py`.
+
+### Ejecutar toda la suite
+
+```bash
+python -m pytest
+```
+
+### Ejecutar un archivo específico
+
+```bash
+python -m pytest tests/test_build_index.py
+python -m pytest tests/test_query.py
+```
+
+### Ejecutar una prueba específica
+
+```bash
+python -m pytest tests/test_query.py::test_load_vector_store_missing_raises -v
+```
+
+### Ver la salida detallada
+
+```bash
+python -m pytest -v
 ```
